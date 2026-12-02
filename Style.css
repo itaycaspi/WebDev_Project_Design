@@ -1,3 +1,9 @@
+@media screen and  (max-width: 600px) {
+    h1 {
+        display: none;
+    }
+}
+
 *{
     margin: 0;
     padding: 0;
@@ -20,6 +26,7 @@ header {
 p {
     margin: 20px;
     line-height: 1.6;
+    color: #ffffff;
 }
 
 #wordspacing {
@@ -44,6 +51,7 @@ img {
 h1 {
     text-align: center;
     margin: 20px 0;
+    color: red;
 }
 
 h3 {
@@ -90,6 +98,8 @@ body{
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    background-attachment: fixed;
+}
 
 p {
     -webkit-text-stroke: 0.4px black;
@@ -99,16 +109,16 @@ h2{
     -webkit-text-stroke: 1px black;
 }
 
-
-    background-attachment: fixed;
-}
-
 p {
     font-size: 18px;
     line-height: 1.6;
     color: #ffffff;
     text-align: justify;
     margin: 30px;
+}
+
+p {
+    font-weight: bold;
 }
 
 .navbar{
@@ -121,6 +131,12 @@ p {
     font-size: 20px;
     font-weight: bold;
     text-decoration: none;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .myButton{
@@ -143,7 +159,3 @@ p {
 .container {
     display: flex;
 }
-p {
-    font-weight: bold;
-}
-
